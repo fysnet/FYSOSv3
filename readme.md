@@ -1,4 +1,4 @@
-![100% Human Created Content](https://www.fysnet.net/grafx/noAIsmall.png "100% Human Created Content")
+![100% Human Created Content](https://www.fysnet.net/blog/2026/12/noAIsmall.png "100% Human Created Content")
 
 This will be the home for the binary files to be able to boot and test FYSOSv3.
 
@@ -17,6 +17,12 @@ The Notepad app, when launched, will automatically show all of the debug log up 
 I know there are a lot of issues and bugs that need to be fixed. This is a big project that has taken years to get to this state, and I know it still needs plenty of work. Please if you find an issue, please let me know: fys [at] fysnet [dot] net
 
 ## News:
+10 Dec 2026:
+  - Multiple updates and fixes.
+  - I had an issue with the APIC timer that I believe is fixed now.
+  - I added the Battery App so you can see that status of the laptop battery.
+  - If you try it, please update you test environment with the new [BOOTx64.EFI](https://github.com/fysnet/FYSOSv3/blob/main/EFI/BOOT/BOOTx64.EFI), [kernel64.sys](https://github.com/fysnet/FYSOSv3/blob/main/system/kernel64.sys), [system.sys](https://github.com/fysnet/FYSOSv3/blob/main/system/system.sys), and [images.sys](https://github.com/fysnet/FYSOSv3/blob/main/system/grfx/images.sys) files in their respected folders.
+
 26 Nov 2026:
   - A bit of work has been done to see why certain test machines would not boot to the desktop.
   - I believe I have fixed a few items that would cause these issues.
