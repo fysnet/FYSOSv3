@@ -17,12 +17,17 @@ The Notepad app, when launched, will automatically show all of the debug log up 
 I know there are a lot of issues and bugs that need to be fixed. This is a big project that has taken years to get to this state, and I know it still needs plenty of work. Please if you find an issue, please let me know: fys [at] fysnet [dot] net
 
 ## News:
+23 Dec 2026:
+  - I have now modified my paging system to allow the video frame buffer to be anywhere in the 64-bit address space. Therefore, there is no need for the video hack explained below.
+  - I have also fixed a bug with the file system, so using the NotePad app to write the debug.txt file should work better.
+  - As always, use the latest [BOOTx64.EFI](https://github.com/fysnet/FYSOSv3/blob/main/EFI/BOOT/BOOTx64.EFI) and [kernel64.sys](https://github.com/fysnet/FYSOSv3/blob/main/system/kernel64.sys) files.
+    
 15 Dec 2026:
-  - On some systems, the firmware will set up the video frame buffer to be above the 32-gig memory mark.
-    If this is the case, my OS won't display anything after the wallpaper is displayed.
-    If you choose to press F7 during the boot processes (watch for the prompt), you can choose to enable the video hack to move the Linear Frame Buffer to below the 32-gig mark. ** However, please note that this is a hack ** Depending on the video card, this can cause the system to reboot instead of using the new address. Use at your own risk.
-  - (My paging system only handles up to 32-gig. Any Frame Buffer Address above that is not handled by my paging system. Something to change I guess)
-  - To properly handle this situation, I would need to have a video card driver for each card available. Something I do not wish to do at the moment.
+  - ~~On some systems, the firmware will set up the video frame buffer to be above the 32-gig memory mark.~~
+    ~~If this is the case, my OS won't display anything after the wallpaper is displayed.~~
+    ~~If you choose to press F7 during the boot processes (watch for the prompt), you can choose to enable the video hack to move the Linear Frame Buffer to below the 32-gig mark. ** However, please note that this is a hack ** Depending on the video card, this can cause the system to reboot instead of using the new address. Use at your own risk.~~
+  - ~~(My paging system only handles up to 32-gig. Any Frame Buffer Address above that is not handled by my paging system. Something to change I guess)~~
+  - ~~To properly handle this situation, I would need to have a video card driver for each card available. Something I do not wish to do at the moment.~~
 
 10 Dec 2026:
   - Multiple updates and fixes.
